@@ -19,7 +19,7 @@ Built a SQL-based data warehouse to analyze sales, customers, and products. Perf
 ## Tech Stack
 - SQL Server
 - T-SQL
-- SSMS / Azure Data Studio
+- SSMS 
 - GitHub
 
 ## Repository Structure
@@ -115,7 +115,6 @@ Contains product-level KPIs such as:
 2. Run `00_init_database.sql` first.
 3. Execute the remaining scripts in order from `01` to `11`.
 4. Run `12_report_customers.sql` and `13_report_products.sql` at the end.
-5. Save screenshots of key outputs for your GitHub repository.
 
 ## Key Business Questions Answered
 - Which products generate the highest revenue?
@@ -123,14 +122,6 @@ Contains product-level KPIs such as:
 - How do sales trends change over time?
 - Which categories dominate total revenue?
 - How can customers and products be segmented for business insight?
-
-## Suggested Screenshots
-Add screenshots of:
-- Database creation result
-- Sample exploration query output
-- Ranking analysis output
-- Customer report output
-- Product report output
 
 ## Conclusion
 This project demonstrates a complete SQL analytics pipeline from database setup to final reporting. It shows the ability to explore data, analyze business performance, and build reusable customer and product reports for decision-making.
